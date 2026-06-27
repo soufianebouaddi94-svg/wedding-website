@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "PowerShell($env:PATH)",
+      "PowerShell($nodePath = Get-ChildItem \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\" -ErrorAction SilentlyContinue; if \\($nodePath\\) { Write-Host \"Found: $nodePath\" } else { Get-ChildItem \"C:\\\\Users\\\\soufi\\\\AppData\\\\Roaming\\\\npm\\\\npm.cmd\" -ErrorAction SilentlyContinue })",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; cd \"c:\\\\Users\\\\soufi\\\\OneDrive\\\\سطح المكتب\\\\soufiane 9\\\\wedding-website\"; npm run build 2>&1)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; cd \"c:\\\\Users\\\\soufi\\\\OneDrive\\\\سطح المكتب\\\\soufiane 9\\\\wedding-website\"; npm install 2>&1 | Select-Object -Last 10)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; cd \"c:\\\\Users\\\\soufi\\\\OneDrive\\\\سطح المكتب\\\\soufiane 9\\\\wedding-website\"; npm install --prefer-offline 2>&1 | Select-Object -Last 5)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; cd \"c:\\\\Users\\\\soufi\\\\OneDrive\\\\سطح المكتب\\\\soufiane 9\\\\wedding-website\"; npm install 2>&1)"
+    ]
+  }
+}
