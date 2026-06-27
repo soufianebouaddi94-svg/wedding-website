@@ -1,0 +1,284 @@
+{
+  "couple": {
+    "bride": {
+      "firstName": "Sophia",
+      "lastName": "Laurent",
+      "photo": "https://images.unsplash.com/photo-1594464007273-1e7c43b5dde4?q=80&w=800&auto=format&fit=crop"
+    },
+    "groom": {
+      "firstName": "Alexander",
+      "lastName": "Montgomery",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop"
+    }
+  },
+
+  "wedding": {
+    "date": "2026-09-20T16:00:00",
+    "hashtag": "#SophiaMeetsAlex",
+    "musicUrl": "",
+    "heroImage": "https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=2070&auto=format&fit=crop",
+    "colors": {
+      "primary": "#C9A66B",
+      "secondary": "#FAF7F2",
+      "accent": "#EADDCB"
+    }
+  },
+
+  "venue": {
+    "name": "Villa Cipressi",
+    "address": "Via IV Novembre, 18, 22016 Varenna CO, Italy",
+    "description": "Nestled along the shimmering shores of Lake Como, Villa Cipressi is a masterpiece of 19th-century architecture surrounded by lush terraced gardens. Our ceremony and reception will be held in this breathtaking setting where history, romance, and natural beauty converge into an unforgettable experience.",
+    "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1920&auto=format&fit=crop",
+    "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy",
+    "googleMapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2775.3!2d9.285!3d46.007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVmlsbGEgQ2lwcmVzc2k!5e0!3m2!1sen!2sus!4v1234567890",
+    "parking": "Complimentary valet parking is available at Villa Cipressi for all guests. Please arrive 30 minutes early. Additional parking is available at Piazza Venini, a short 5-minute walk from the venue.",
+    "coordinates": { "lat": 46.007, "lng": 9.285 },
+    "nearbyHotels": [
+      {
+        "name": "Hotel Royal Victoria",
+        "distance": "2 min walk",
+        "stars": 4,
+        "url": "#",
+        "priceRange": "$$$$"
+      },
+      {
+        "name": "Albergo Varenna",
+        "distance": "5 min walk",
+        "stars": 3,
+        "url": "#",
+        "priceRange": "$$$"
+      },
+      {
+        "name": "Hotel du Lac",
+        "distance": "10 min walk",
+        "stars": 4,
+        "url": "#",
+        "priceRange": "$$$$"
+      }
+    ]
+  },
+
+  "story": [
+    {
+      "id": 1,
+      "emoji": "☕",
+      "title": "First Meeting",
+      "date": "March 14, 2019",
+      "description": "It was a rainy Tuesday afternoon in Paris when Alexander walked into the little bookshop on Rue de Rivoli where Sophia was browsing. He reached for the same copy of Fitzgerald's Tender is the Night. Their eyes met over a dog-eared page, and the rest, as they say, is history.",
+      "image": "https://images.unsplash.com/photo-1543171168-90c5f8e2d9f8?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "emoji": "🍷",
+      "title": "First Date",
+      "date": "March 21, 2019",
+      "description": "Alexander invited Sophia to dinner at a small candlelit bistro in Montmartre. They talked until midnight over wine and crème brûlée, discovering shared passions for travel, architecture, and terrible puns. The city sparkled below them, and they both knew something magical had begun.",
+      "image": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "emoji": "💍",
+      "title": "The Proposal",
+      "date": "December 24, 2024",
+      "description": "On Christmas Eve, under a sky full of stars on the terrace of Villa Balbianello, with the still waters of Lake Como reflecting the moonlight, Alexander got down on one knee. With tears of joy and a trembling yes, Sophia said the word that changed everything forever.",
+      "image": "https://images.unsplash.com/photo-1455803679773-7c3e84ab3db8?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "emoji": "👰",
+      "title": "Our Wedding Day",
+      "date": "September 20, 2026",
+      "description": "The day we have been dreaming of — surrounded by the people we love most, in the most beautiful place on earth. We can't wait to begin forever together, and we're so grateful you'll be there to witness every magical moment.",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop"
+    }
+  ],
+
+  "schedule": [
+    {
+      "id": 1,
+      "time": "3:30 PM",
+      "title": "Guest Arrival",
+      "subtitle": "Welcome drinks & seating",
+      "location": "Garden Terrace, Villa Cipressi",
+      "icon": "🌸",
+      "dressCode": "Black tie optional",
+      "description": "Guests are invited to arrive and enjoy welcome prosecco in the terraced gardens overlooking the lake.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    },
+    {
+      "id": 2,
+      "time": "4:00 PM",
+      "title": "Wedding Ceremony",
+      "subtitle": "Exchange of vows",
+      "location": "Chapel Garden, Villa Cipressi",
+      "icon": "💒",
+      "dressCode": "Black tie",
+      "description": "The ceremony will take place in the breathtaking chapel garden, with sweeping views across Lake Como.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    },
+    {
+      "id": 3,
+      "time": "5:30 PM",
+      "title": "Cocktail Hour",
+      "subtitle": "Canapés & celebration",
+      "location": "Lakeside Terrace",
+      "icon": "🥂",
+      "dressCode": "Cocktail attire",
+      "description": "Join us for champagne, artisanal canapés, and live jazz quartet on the lakeside terrace as the sun sets over the Alps.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    },
+    {
+      "id": 4,
+      "time": "7:00 PM",
+      "title": "Dinner Reception",
+      "subtitle": "Fine dining experience",
+      "location": "Grand Ballroom, Villa Cipressi",
+      "icon": "🍽️",
+      "dressCode": "Formal",
+      "description": "A five-course dinner crafted by Michelin-starred chef Marco Bianchi, featuring the finest seasonal ingredients from Lake Como and the surrounding region.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    },
+    {
+      "id": 5,
+      "time": "9:30 PM",
+      "title": "Party & Dancing",
+      "subtitle": "Music & celebration",
+      "location": "Grand Ballroom & Terrace",
+      "icon": "🎶",
+      "dressCode": "Comfortable elegance",
+      "description": "Dance the night away with live music from our 10-piece band. The night is young and the celebrations have just begun.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    },
+    {
+      "id": 6,
+      "time": "12:00 AM",
+      "title": "After Party",
+      "subtitle": "Late-night lounge",
+      "location": "Cave Bar, Villa Cipressi",
+      "icon": "✨",
+      "dressCode": "Whatever feels right",
+      "description": "For those who aren't ready for the night to end — join us in the intimate cave bar for cocktails, late-night bites, and memories that last a lifetime.",
+      "googleMapsUrl": "https://maps.google.com/?q=Villa+Cipressi+Varenna+Italy"
+    }
+  ],
+
+  "gallery": [
+    { "id": 1, "src": "https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=800&auto=format&fit=crop", "alt": "Wedding ceremony", "category": "ceremony" },
+    { "id": 2, "src": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop", "alt": "First dance", "category": "reception" },
+    { "id": 3, "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop", "alt": "Wedding rings", "category": "details" },
+    { "id": 4, "src": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=800&auto=format&fit=crop", "alt": "Wedding flowers", "category": "flowers" },
+    { "id": 5, "src": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=800&auto=format&fit=crop", "alt": "Couple portrait", "category": "portraits" },
+    { "id": 6, "src": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?q=80&w=800&auto=format&fit=crop", "alt": "Reception decor", "category": "reception" },
+    { "id": 7, "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=800&auto=format&fit=crop", "alt": "Wedding dress", "category": "bride" },
+    { "id": 8, "src": "https://images.unsplash.com/photo-1594464007273-1e7c43b5dde4?q=80&w=800&auto=format&fit=crop", "alt": "Bride portrait", "category": "bride" },
+    { "id": 9, "src": "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?q=80&w=800&auto=format&fit=crop", "alt": "Table setting", "category": "details" },
+    { "id": 10, "src": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800&auto=format&fit=crop", "alt": "Romantic moment", "category": "portraits" },
+    { "id": 11, "src": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=800&auto=format&fit=crop", "alt": "Venue exterior", "category": "venue" },
+    { "id": 12, "src": "https://images.unsplash.com/photo-1455803679773-7c3e84ab3db8?q=80&w=800&auto=format&fit=crop", "alt": "Engagement ring", "category": "details" }
+  ],
+
+  "registry": [
+    {
+      "id": 1,
+      "name": "Amazon Registry",
+      "description": "Browse our curated wish list of home essentials, kitchen appliances, and special items we've selected for our new home together.",
+      "icon": "🛍️",
+      "color": "#FF9900",
+      "url": "#",
+      "buttonText": "View Registry"
+    },
+    {
+      "id": 2,
+      "name": "Honeymoon Fund",
+      "description": "Help us create memories on our dream honeymoon to the Amalfi Coast and Santorini. Contribute to specific experiences like dinner, spa days, or excursions.",
+      "icon": "🌊",
+      "color": "#4A90E2",
+      "url": "#",
+      "buttonText": "Contribute Now"
+    },
+    {
+      "id": 3,
+      "name": "Cash Gift",
+      "description": "A monetary gift toward our future home, furniture, or adventures together is deeply appreciated and will be put to wonderful use.",
+      "icon": "💝",
+      "color": "#C9A66B",
+      "url": "#",
+      "buttonText": "Send Gift"
+    },
+    {
+      "id": 4,
+      "name": "Experience Gifts",
+      "description": "Give us the gift of experiences — cooking classes in Rome, wine tasting in Tuscany, or a sunset boat tour on Lake Como.",
+      "icon": "🎭",
+      "color": "#9B59B6",
+      "url": "#",
+      "buttonText": "Browse Experiences"
+    }
+  ],
+
+  "faq": [
+    {
+      "question": "What is the dress code?",
+      "answer": "The ceremony is black tie optional — think floor-length gowns or elegant cocktail dresses for ladies, and dark suits or tuxedos for gentlemen. We'd love for everyone to dress their most glamorous! Please avoid white, cream, or ivory to honor the bride."
+    },
+    {
+      "question": "Are children welcome?",
+      "answer": "While we love your little ones, this is an adults-only celebration (18+). We hope this gives you a wonderful excuse for a romantic night out! We recommend arranging childcare in advance as the venue has limited nearby options."
+    },
+    {
+      "question": "Where can I park?",
+      "answer": "Complimentary valet parking is available at Villa Cipressi for all guests. Additional parking is available at Piazza Venini, a 5-minute walk. If you plan to drink, we strongly encourage using the shuttle service between our partner hotels and the venue."
+    },
+    {
+      "question": "Is there a shuttle service?",
+      "answer": "Yes! We've arranged complimentary shuttles from Hotel Royal Victoria, Albergo Varenna, and Hotel du Lac at 3:00 PM and 3:30 PM. Return shuttles will run at midnight and 1:00 AM. Please RSVP your shuttle preference on the RSVP form."
+    },
+    {
+      "question": "Which hotels do you recommend?",
+      "answer": "We've arranged room blocks at Hotel Royal Victoria (4-star, 2-min walk), Albergo Varenna (3-star, 5-min walk), and Hotel du Lac (4-star, 10-min walk). Please book early — they fill up fast in September! Mention 'Laurent-Montgomery Wedding' for our special rates."
+    },
+    {
+      "question": "Can I take photos during the ceremony?",
+      "answer": "We're having an 'unplugged ceremony' — meaning no phones or cameras during the vows. Our professional photography team will capture every magical moment. Please put devices away from 4:00–5:00 PM. Photos are very welcome during cocktail hour, dinner, and dancing!"
+    },
+    {
+      "question": "Will there be vegetarian/vegan options?",
+      "answer": "Absolutely! Our menu includes delicious vegetarian, vegan, and gluten-free options. Please indicate your dietary preferences on the RSVP form so our chef can prepare accordingly. If you have severe allergies, please contact us directly so we can ensure your safety."
+    },
+    {
+      "question": "What happens if the weather is bad?",
+      "answer": "The ceremony and cocktail hour have beautiful covered alternatives within Villa Cipressi. The dinner and reception are indoors in the Grand Ballroom. September weather in Lake Como is typically gorgeous — but we're prepared for any surprise!"
+    }
+  ],
+
+  "contact": {
+    "email": "sophia.alex.wedding@gmail.com",
+    "phone": "+1 (555) 123-4567",
+    "whatsapp": "+15551234567",
+    "instagram": "@sophiameetsalex",
+    "facebook": "SophiaAndAlexander2026",
+    "weddingWebsite": "https://sophiameetsalex.com"
+  },
+
+  "rsvp": {
+    "formType": "formspree",
+    "formspreeId": "YOUR_FORMSPREE_ID",
+    "netlifyFormName": "rsvp",
+    "deadline": "August 1, 2026",
+    "maxGuests": 2,
+    "mealOptions": ["Chicken", "Beef", "Fish", "Vegetarian", "Vegan", "Kids Meal"],
+    "googleFormsUrl": ""
+  },
+
+  "social": {
+    "instagram": "https://instagram.com/sophiameetsalex",
+    "facebook": "https://facebook.com/SophiaAndAlexander2026",
+    "pinterest": ""
+  },
+
+  "seo": {
+    "title": "Sophia & Alexander — Wedding September 20, 2026 | Villa Cipressi, Lake Como",
+    "description": "Join us for the wedding celebration of Sophia Laurent and Alexander Montgomery at Villa Cipressi, Lake Como, Italy on September 20, 2026.",
+    "keywords": "Sophia Laurent Alexander Montgomery wedding Lake Como Villa Cipressi 2026"
+  }
+}
